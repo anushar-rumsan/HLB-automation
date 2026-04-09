@@ -1,0 +1,25 @@
+- generic [ref=e20]:
+  - banner [ref=e21]:
+    - generic [ref=e23]:
+      - button "back" [ref=e26] [cursor=pointer]:
+        - generic [ref=e27]:
+          - img:
+            - generic:
+              - img
+      - generic [ref=e30]:
+        - generic: Wallet Login
+      - img [ref=e32]
+  - main [ref=e35]:
+    - generic [ref=e37]:
+      - generic:
+        - textbox [ref=e45]:
+          - /placeholder: Please enter 12 words pneumonics
+        - generic [ref=e47]:
+          - generic:
+            - generic:
+              - button "Submit" [disabled]:
+                - generic:
+                  - generic: Submit
+            - button "Cancel" [ref=e50] [cursor=pointer]:
+              - generic [ref=e51]:
+                - generic: Cancel

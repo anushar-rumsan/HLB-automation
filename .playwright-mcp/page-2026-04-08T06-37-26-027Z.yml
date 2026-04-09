@@ -1,0 +1,17 @@
+- main [ref=e7]:
+  - generic [ref=e8]:
+    - generic:
+      - generic [ref=e10]:
+        - generic:
+          - generic:
+            - img
+          - generic [ref=e11]:
+            - generic: Vein-to-Vein
+          - generic [ref=e12]:
+            - generic:
+              - text: Your blood
+              - text: Donation Journey
+              - text: is Getting Smarter
+      - button "Wallet Login" [ref=e16] [cursor=pointer]:
+        - generic [ref=e17]:
+          - generic: Wallet Login

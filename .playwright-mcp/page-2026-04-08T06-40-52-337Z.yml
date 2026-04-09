@@ -1,0 +1,122 @@
+- generic [ref=e2]:
+  - generic [ref=e63]:
+    - generic [ref=e248]:
+      - banner [ref=e249]:
+        - generic [ref=e251]:
+          - button [ref=e378] [cursor=pointer]:
+            - generic [ref=e255]:
+              - img:
+                - generic:
+                  - img
+          - img [ref=e260]
+      - main [ref=e263]:
+        - generic [ref=e264]:
+          - generic [ref=e265]:
+            - generic [ref=e266]:
+              - img [ref=e271]:
+                - img [ref=e273]
+              - img [ref=e279]:
+                - img [ref=e281]
+            - generic [ref=e284]:
+              - button [ref=e379] [cursor=pointer]:
+                - generic [ref=e288]:
+                  - img:
+                    - generic:
+                      - img
+              - button [ref=e380] [cursor=pointer]
+          - img [ref=e295]:
+            - img [ref=e297]
+          - generic [ref=e300]:
+            - img [ref=e302]:
+              - img [ref=e304]
+            - generic [ref=e307]: from20thto20th May 2026
+          - generic [ref=e308]:
+            - img [ref=e310]:
+              - img [ref=e312]
+            - generic [ref=e316]: 10:00 AMto03:00 AM
+            - img [ref=e318]:
+              - img [ref=e320]
+          - img [ref=e325]:
+            - img [ref=e327]
+          - img [ref=e333]:
+            - img [ref=e335]
+        - separator [ref=e338]
+        - separator [ref=e350]
+        - generic [ref=e351]:
+          - tablist [ref=e354]:
+            - generic [ref=e355] [cursor=pointer]:
+              - tab:
+                - generic:
+                  - generic: Blood Group
+            - generic [ref=e356] [cursor=pointer]:
+              - tab:
+                - generic:
+                  - generic: Age Group
+            - generic [ref=e357] [cursor=pointer]:
+              - tab [selected]:
+                - generic:
+                  - generic: Gender
+          - list [ref=e360]:
+            - img [ref=e361]
+        - tablist [ref=e362]:
+          - generic [ref=e363] [cursor=pointer]:
+            - tab [selected]:
+              - generic:
+                - generic: Donors
+          - generic [ref=e364] [cursor=pointer]:
+            - tab:
+              - generic:
+                - generic: Volunteers
+          - generic [ref=e365] [cursor=pointer]:
+            - tab:
+              - generic:
+                - generic: Pledgors
+        - main [ref=e368]:
+          - search [ref=e373]:
+            - generic [ref=e374]:
+              - searchbox [ref=e381]
+              - img:
+                - generic:
+                  - img
+          - list [ref=e376]:
+            - paragraph [ref=e377]: No Donors.
+    - tablist [ref=e88]:
+      - tab [ref=e382] [cursor=pointer]:
+        - generic [ref=e91]:
+          - img [ref=e92]:
+            - img [ref=e94]
+          - generic [ref=e97]: Home
+      - tab [selected] [ref=e383] [cursor=pointer]:
+        - generic [ref=e100]:
+          - img [ref=e101]:
+            - img [ref=e103]
+          - generic [ref=e115]: Events
+      - tab [ref=e384] [cursor=pointer]:
+        - generic [ref=e118]:
+          - img [ref=e119]:
+            - img [ref=e121]
+          - generic [ref=e124]: Organization
+      - tab [ref=e385] [cursor=pointer]:
+        - generic [ref=e127]:
+          - img [ref=e128]:
+            - img [ref=e130]
+          - generic [ref=e133]: Donors
+      - tab [ref=e386] [cursor=pointer]:
+        - generic [ref=e136]:
+          - img [ref=e137]:
+            - img [ref=e139]
+          - generic [ref=e142]: Organizer
+  - dialog [ref=e389]:
+    - generic [ref=e395]:
+      - generic:
+        - heading "Scan the QR to register for event" [level=4] [ref=e397]
+        - img [ref=e399]
+        - paragraph [ref=e404] [cursor=pointer]: https://events-dev.hamrolifebank.com/events/94afd42a-8095-4aa6-be84-e5ae1dd46dc4/public/pledgor
+        - generic [ref=e405]:
+          - generic:
+            - button "Close" [ref=e408] [cursor=pointer]:
+              - generic [ref=e409]:
+                - generic: Close
+            - button "Copy" [ref=e412] [cursor=pointer]:
+              - generic [ref=e413]:
+                - generic: Copy

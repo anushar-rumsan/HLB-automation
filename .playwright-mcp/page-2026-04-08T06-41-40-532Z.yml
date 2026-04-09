@@ -1,0 +1,97 @@
+- generic [ref=e63]:
+  - generic [ref=e675]:
+    - banner [ref=e676]:
+      - generic [ref=e678]:
+        - button "back" [ref=e681] [cursor=pointer]:
+          - generic [ref=e682]:
+            - img:
+              - generic:
+                - img
+        - generic [ref=e685]:
+          - generic: Donor Detail
+        - img [ref=e687]
+    - main [ref=e690]:
+      - generic:
+        - generic [ref=e691]:
+          - img [ref=e692]:
+            - img [ref=e694]
+          - generic [ref=e696]: 1AYUSH KHANAL
+        - generic [ref=e698]:
+          - generic:
+            - heading "Address" [level=2] [ref=e699]:
+              - generic: Address
+            - heading [level=3]
+        - generic [ref=e701]:
+          - generic:
+            - heading "Contact" [level=2] [ref=e702]:
+              - generic: Contact
+            - heading "9844621877" [level=3] [ref=e703]:
+              - generic: "9844621877"
+        - generic [ref=e705]:
+          - generic:
+            - heading "Email" [level=2] [ref=e706]:
+              - generic: Email
+            - heading [level=3]
+        - generic [ref=e708]:
+          - generic:
+            - heading "Gender" [level=2] [ref=e709]:
+              - generic: Gender
+            - heading "MALE" [level=3] [ref=e710]:
+              - generic: MALE
+        - generic [ref=e712]:
+          - generic:
+            - heading "BloodGroup" [level=2] [ref=e713]:
+              - generic: BloodGroup
+            - heading "O_POSITIVE" [level=3] [ref=e714]:
+              - generic [ref=e716]:
+                - generic: O_POSITIVE
+        - heading "Past Event" [level=2] [ref=e720]:
+          - generic:
+            - text: Past Event
+            - img [ref=e722] [cursor=pointer]:
+              - img [ref=e724]
+        - generic [ref=e727]:
+          - generic:
+            - heading "Last Donated" [level=2] [ref=e728]:
+              - generic: Last Donated
+            - heading [level=3]
+        - heading "IsNationalWideDonor" [level=3] [ref=e731]:
+          - generic: IsNationalWideDonor
+        - generic [ref=e733]:
+          - generic:
+            - heading "Total count of Donation" [level=3] [ref=e734]:
+              - generic: Total count of Donation
+            - generic [ref=e735]:
+              - generic: "0"
+  - tablist [ref=e88]:
+    - generic:
+      - tab "Home" [ref=e418] [cursor=pointer]:
+        - generic [ref=e91]:
+          - generic:
+            - img [ref=e92]:
+              - img [ref=e94]
+            - generic [ref=e97]: Home
+      - tab "Events" [ref=e419] [cursor=pointer]:
+        - generic [ref=e100]:
+          - generic:
+            - img [ref=e101]:
+              - img [ref=e103]
+            - generic [ref=e115]: Events
+      - tab "Organization" [ref=e420] [cursor=pointer]:
+        - generic [ref=e118]:
+          - generic:
+            - img [ref=e119]:
+              - img [ref=e121]
+            - generic [ref=e124]: Organization
+      - tab "Donors" [selected] [ref=e421] [cursor=pointer]:
+        - generic [ref=e127]:
+          - generic:
+            - img [ref=e128]:
+              - img [ref=e130]
+            - generic [ref=e133]: Donors
+      - tab "Organizer" [ref=e422] [cursor=pointer]:
+        - generic [ref=e136]:
+          - generic:
+            - img [ref=e137]:
+              - img [ref=e139]
+            - generic [ref=e142]: Organizer

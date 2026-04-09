@@ -1,0 +1,128 @@
+- generic [ref=e63]:
+  - generic [ref=e143]:
+    - banner [ref=e144]:
+      - generic [ref=e146]:
+        - button "back" [ref=e149] [cursor=pointer]:
+          - generic [ref=e150]:
+            - img:
+              - generic:
+                - img
+        - generic [ref=e153]:
+          - generic: Event List
+        - img [ref=e155]
+    - tablist [ref=e156]:
+      - generic:
+        - generic [ref=e157] [cursor=pointer]:
+          - tab "Upcoming Events" [selected]:
+            - generic:
+              - generic:
+                - generic: Upcoming Events
+        - generic [ref=e158] [cursor=pointer]:
+          - tab "Past Events":
+            - generic:
+              - generic:
+                - generic: Past Events
+    - main [ref=e161]:
+      - list [ref=e162]:
+        - list [ref=e163]:
+          - listitem [ref=e164]:
+            - generic [ref=e169] [cursor=pointer]:
+              - generic:
+                - generic [ref=e170]:
+                  - generic [ref=e172]:
+                    - generic: Ragta dann garau
+                  - generic [ref=e173]:
+                    - generic:
+                      - generic [ref=e174]:
+                        - generic: 20 May, 2026
+                      - generic [ref=e175]:
+                        - generic: "50"
+                      - generic [ref=e176]:
+                        - generic: 1 day event
+                - img [ref=e178]:
+                  - img [ref=e180]
+          - listitem [ref=e182]:
+            - generic [ref=e187] [cursor=pointer]:
+              - generic:
+                - generic [ref=e188]:
+                  - generic [ref=e190]:
+                    - generic: Ragta dann garau
+                  - generic [ref=e191]:
+                    - generic:
+                      - generic [ref=e192]:
+                        - generic: 20 May, 2026
+                      - generic [ref=e193]:
+                        - generic: "50"
+                      - generic [ref=e194]:
+                        - generic: 1 day event
+                - img [ref=e196]:
+                  - img [ref=e198]
+          - listitem [ref=e200]:
+            - generic [ref=e205] [cursor=pointer]:
+              - generic:
+                - generic [ref=e206]:
+                  - generic [ref=e208]:
+                    - generic: Ragta dann garau
+                  - generic [ref=e209]:
+                    - generic:
+                      - generic [ref=e210]:
+                        - generic: 20 May, 2026
+                      - generic [ref=e211]:
+                        - generic: "50"
+                      - generic [ref=e212]:
+                        - generic: 1 day event
+                - img [ref=e214]:
+                  - img [ref=e216]
+          - listitem [ref=e218]:
+            - generic [ref=e223] [cursor=pointer]:
+              - generic:
+                - generic [ref=e224]:
+                  - generic [ref=e226]:
+                    - generic: Ragta dann garau
+                  - generic [ref=e227]:
+                    - generic:
+                      - generic [ref=e228]:
+                        - generic: 20 May, 2026
+                      - generic [ref=e229]:
+                        - generic: "50"
+                      - generic [ref=e230]:
+                        - generic: 4 day event
+                - img [ref=e232]:
+                  - img [ref=e234]
+    - button [ref=e238] [cursor=pointer]:
+      - img [ref=e239]:
+        - img [ref=e241]
+      - img [ref=e244]:
+        - img [ref=e246]
+  - tablist [ref=e88]:
+    - generic:
+      - tab "Home" [ref=e90] [cursor=pointer]:
+        - generic [ref=e91]:
+          - generic:
+            - img [ref=e92]:
+              - img [ref=e94]
+            - generic [ref=e97]: Home
+      - tab "Events" [selected] [ref=e99] [cursor=pointer]:
+        - generic [ref=e100]:
+          - generic:
+            - img [ref=e101]:
+              - img [ref=e103]
+            - generic [ref=e115]: Events
+      - tab "Organization" [ref=e117] [cursor=pointer]:
+        - generic [ref=e118]:
+          - generic:
+            - img [ref=e119]:
+              - img [ref=e121]
+            - generic [ref=e124]: Organization
+      - tab "Donors" [ref=e126] [cursor=pointer]:
+        - generic [ref=e127]:
+          - generic:
+            - img [ref=e128]:
+              - img [ref=e130]
+            - generic [ref=e133]: Donors
+      - tab "Organizer" [ref=e135] [cursor=pointer]:
+        - generic [ref=e136]:
+          - generic:
+            - img [ref=e137]:
+              - img [ref=e139]
+            - generic [ref=e142]: Organizer

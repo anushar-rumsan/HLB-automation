@@ -1,0 +1,48 @@
+- generic [ref=e63]:
+  - generic [ref=e66]:
+    - banner [ref=e67]:
+      - img [ref=e71]
+    - main [ref=e74]:
+      - generic [ref=e76]:
+        - generic:
+          - img [ref=e79]
+          - generic [ref=e81] [cursor=pointer]:
+            - generic:
+              - heading "Santosh Shrestha" [level=1] [ref=e82]
+              - paragraph [ref=e83]: rcn94ru3r9 u34r3yrc7ry4r73c48r3y4c73yr
+          - generic [ref=e85]:
+            - generic:
+              - heading "Hamro Lifebank" [level=3] [ref=e86]
+              - paragraph [ref=e87]: "9845088542"
+  - tablist [ref=e88]:
+    - generic:
+      - tab "Home" [selected] [ref=e90] [cursor=pointer]:
+        - generic [ref=e91]:
+          - generic:
+            - img [ref=e92]:
+              - img [ref=e94]
+            - generic [ref=e97]: Home
+      - tab "Events" [ref=e99] [cursor=pointer]:
+        - generic [ref=e100]:
+          - generic:
+            - img [ref=e101]:
+              - img [ref=e103]
+            - generic [ref=e115]: Events
+      - tab "Organization" [ref=e117] [cursor=pointer]:
+        - generic [ref=e118]:
+          - generic:
+            - img [ref=e119]:
+              - img [ref=e121]
+            - generic [ref=e124]: Organization
+      - tab "Donors" [ref=e126] [cursor=pointer]:
+        - generic [ref=e127]:
+          - generic:
+            - img [ref=e128]:
+              - img [ref=e130]
+            - generic [ref=e133]: Donors
+      - tab "Organizer" [ref=e135] [cursor=pointer]:
+        - generic [ref=e136]:
+          - generic:
+            - img [ref=e137]:
+              - img [ref=e139]
+            - generic [ref=e142]: Organizer

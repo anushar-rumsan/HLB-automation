@@ -1,0 +1,189 @@
+- generic [ref=e63]:
+  - generic [ref=e248]:
+    - banner [ref=e249]:
+      - generic [ref=e251]:
+        - button "back" [ref=e414] [cursor=pointer]:
+          - generic [ref=e255]:
+            - img:
+              - generic:
+                - img
+        - generic [ref=e258]:
+          - generic: Event Detail
+        - img [ref=e260]
+    - main [ref=e263]:
+      - generic:
+        - generic [ref=e264]:
+          - generic:
+            - generic [ref=e265]:
+              - generic:
+                - generic [ref=e266]:
+                  - generic:
+                    - generic [ref=e268]:
+                      - generic: Ragta dann garau
+                    - generic [ref=e269]:
+                      - generic:
+                        - img [ref=e271]:
+                          - img [ref=e273]
+                        - generic [ref=e276]:
+                          - generic:
+                            - generic: Sanepa
+                    - generic [ref=e277]:
+                      - generic:
+                        - img [ref=e279]:
+                          - img [ref=e281]
+                        - generic [ref=e283]:
+                          - generic:
+                            - generic: "false"
+                - generic [ref=e284]:
+                  - generic:
+                    - button "Qrcode" [ref=e415] [cursor=pointer]:
+                      - generic [ref=e288]:
+                        - generic: Qrcode
+                        - generic:
+                          - img:
+                            - generic:
+                              - img
+                    - button "Edit" [ref=e416] [cursor=pointer]:
+                      - generic [ref=e292]:
+                        - generic: Edit
+            - generic [ref=e293]:
+              - generic:
+                - img [ref=e295]:
+                  - img [ref=e297]
+                - generic [ref=e299]:
+                  - generic:
+                    - generic: Dristi dd
+            - generic [ref=e300]:
+              - generic:
+                - img [ref=e302]:
+                  - img [ref=e304]
+                - generic [ref=e307]:
+                  - generic: from20thto20th May 2026
+            - generic [ref=e308]:
+              - generic:
+                - img [ref=e310]:
+                  - img [ref=e312]
+                - generic [ref=e316]:
+                  - generic: 10:00 AMto03:00 AM
+                - img [ref=e318]:
+                  - img [ref=e320]
+                - generic [ref=e322]:
+                  - generic:
+                    - generic: "9843820682"
+            - generic [ref=e323]:
+              - generic:
+                - img [ref=e325]:
+                  - img [ref=e327]
+                - generic [ref=e330]:
+                  - generic:
+                    - generic: Red Cross - Bharatpur
+            - generic [ref=e331]:
+              - generic:
+                - img [ref=e333]:
+                  - img [ref=e335]
+                - generic [ref=e337]:
+                  - generic:
+                    - generic: Bharatpur Red Cross Society
+        - separator [ref=e338]
+        - generic [ref=e340]:
+          - generic:
+            - generic [ref=e341]:
+              - generic:
+                - generic [ref=e342]:
+                  - generic: "50"
+                - generic [ref=e343]:
+                  - generic: Target Donors
+            - generic [ref=e344]:
+              - generic:
+                - generic [ref=e345]:
+                  - generic: "0"
+                - generic [ref=e346]:
+                  - generic: Total Pledgors
+            - generic [ref=e347]:
+              - generic:
+                - generic [ref=e348]:
+                  - generic: "0"
+                - generic [ref=e349]:
+                  - generic: Total Donors
+        - separator [ref=e350]
+        - generic [ref=e351]:
+          - generic:
+            - tablist [ref=e354]:
+              - generic:
+                - generic [ref=e355] [cursor=pointer]:
+                  - tab "Blood Group":
+                    - generic:
+                      - generic:
+                        - generic: Blood Group
+                - generic [ref=e356] [cursor=pointer]:
+                  - tab "Age Group":
+                    - generic:
+                      - generic:
+                        - generic: Age Group
+                - generic [ref=e357] [cursor=pointer]:
+                  - tab "Gender" [selected]:
+                    - generic:
+                      - generic:
+                        - generic: Gender
+            - list [ref=e360]:
+              - img [ref=e361]
+        - tablist [ref=e362]:
+          - generic:
+            - generic [ref=e363] [cursor=pointer]:
+              - tab "Donors" [selected]:
+                - generic:
+                  - generic:
+                    - generic: Donors
+            - generic [ref=e364] [cursor=pointer]:
+              - tab "Volunteers":
+                - generic:
+                  - generic:
+                    - generic: Volunteers
+            - generic [ref=e365] [cursor=pointer]:
+              - tab "Pledgors":
+                - generic:
+                  - generic:
+                    - generic: Pledgors
+        - main [ref=e368]:
+          - generic:
+            - search [ref=e373]:
+              - generic [ref=e374]:
+                - searchbox "search text" [ref=e417]
+                - img:
+                  - generic:
+                    - img
+            - list [ref=e376]:
+              - paragraph [ref=e377]: No Donors.
+              - paragraph
+  - tablist [ref=e88]:
+    - generic:
+      - tab "Home" [ref=e418] [cursor=pointer]:
+        - generic [ref=e91]:
+          - generic:
+            - img [ref=e92]:
+              - img [ref=e94]
+            - generic [ref=e97]: Home
+      - tab "Events" [selected] [ref=e419] [cursor=pointer]:
+        - generic [ref=e100]:
+          - generic:
+            - img [ref=e101]:
+              - img [ref=e103]
+            - generic [ref=e115]: Events
+      - tab "Organization" [ref=e420] [cursor=pointer]:
+        - generic [ref=e118]:
+          - generic:
+            - img [ref=e119]:
+              - img [ref=e121]
+            - generic [ref=e124]: Organization
+      - tab "Donors" [ref=e421] [cursor=pointer]:
+        - generic [ref=e127]:
+          - generic:
+            - img [ref=e128]:
+              - img [ref=e130]
+            - generic [ref=e133]: Donors
+      - tab "Organizer" [ref=e422] [cursor=pointer]:
+        - generic [ref=e136]:
+          - generic:
+            - img [ref=e137]:
+              - img [ref=e139]
+            - generic [ref=e142]: Organizer
